@@ -1,8 +1,8 @@
 # Save the Burnt Rice: A Three-Step Kitchen Rescue
 
-[![make.fun competition](https://img.shields.io/badge/make.fun-Save%20the%20Burnt%20Rice-blue)](https://make.fun/c/u-kiencx-save-the-burnt-rice-a-three-step-kitchen-425b32ea)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
-[![Entry: three steps, 277 chars](https://img.shields.io/badge/entry-3%20steps%20%C2%B7%20277%20chars-green)](https://make.fun/c/u-kiencx-save-the-burnt-rice-a-three-step-kitchen-425b32ea)
+[![make.fun · u-kiencx-save-the-burnt-rice-a-three-step-kitchen-425b32ea](https://make.fun/badge/u-kiencx-save-the-burnt-rice-a-three-step-kitchen-425b32ea.svg)](https://make.fun/c/u-kiencx-save-the-burnt-rice-a-three-step-kitchen-425b32ea)
+[![rank](https://make.fun/badge/u-kiencx-save-the-burnt-rice-a-three-step-kitchen-425b32ea/uzytry/u-kiencx-burnt-rice-entry/rank.svg)](https://make.fun/c/u-kiencx-save-the-burnt-rice-a-three-step-kitchen-425b32ea)
+[![reward](https://make.fun/badge/u-kiencx-save-the-burnt-rice-a-three-step-kitchen-425b32ea/uzytry/u-kiencx-burnt-rice-entry/reward.svg)](https://make.fun/c/u-kiencx-save-the-burnt-rice-a-three-step-kitchen-425b32ea)
 
 Entry for the make.fun competition
 [**Save the Burnt Rice: A Three-Step Kitchen Rescue**](https://make.fun/c/u-kiencx-save-the-burnt-rice-a-three-step-kitchen-425b32ea):
